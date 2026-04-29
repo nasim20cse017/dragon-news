@@ -24,5 +24,5 @@ export async function proxy(request) {
 
 
 export const config = {
-    matcher: ['/career', '/category/:path*'],
+    matcher: ['/career', '/news/:path*'],
 } 
